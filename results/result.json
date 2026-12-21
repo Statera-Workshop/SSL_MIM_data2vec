@@ -1,0 +1,17 @@
+{
+ "name": "ssl_data2vec",
+ "group": "SSL_A",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, probe above random-init",
+ "metric": "linear-probe top-1 (36 classes)",
+ "value": 0.5732,
+ "chance": 0.5374,
+ "first10_loss": 0.10052,
+ "last10_loss": 0.03848,
+ "gpu_h": 0.12,
+ "gpu": "0",
+ "seed": 777,
+ "date": "2026-12-21 14:48",
+ "notes": "data2vec (Baevski et al. 2022): EMA teacher (0.998) sees the full crop, student sees a blockwise 60 % masked crop and regresses the mean of the teacher's top-4 block outputs (parameter-free layer norm) at masked patches, smooth L1; pre-training 4000 steps x 128 crops; probe on 26716 / 6699 crops; seed 777"
+}
